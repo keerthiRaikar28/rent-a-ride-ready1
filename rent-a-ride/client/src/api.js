@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+const API = "https://rent-a-ride-ready1.onrender.com/api";
 export const SERVER = API.replace(/\/api$/, "");
 export const img = (p) => (p?.startsWith("/uploads") ? SERVER + p : p || "https://placehold.co/600x400?text=No+image");
 export const CITIES = ["Bengaluru", "Hosur", "Mysuru", "Coorg", "Chennai", "Hyderabad", "Mumbai", "Delhi"];
